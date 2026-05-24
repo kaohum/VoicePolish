@@ -1,0 +1,15 @@
+# Core dependencies
+funasr>=1.0
+modelscope
+torch
+torchaudio
+numpy
+
+# Audio
+pyaudio>=0.2.14
+
+# LLM API
+requests
+
+# Clipboard
+pyperclip>=1.11.0
